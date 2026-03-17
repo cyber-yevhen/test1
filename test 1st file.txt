@@ -1,0 +1,4 @@
+first test text.
+end.
+Git does not allow to commit.
+Git allows, if you add filename.
